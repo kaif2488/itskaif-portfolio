@@ -55,13 +55,14 @@ function ContactDoodle() {
     </svg>
   )
 }
+//// Blogs 
 
 function BlogPage() {
   return (
     <main className="blog-page shell" id="top">
       <section className="blog-intro" aria-labelledby="blog-title">
         <p className="eyebrow">Blog</p>
-        <h1 id="blog-title">Writing about things I’m learning, building, and figuring out.</h1>
+        <h1 id="blog-title">Learning, building, and figuring out.</h1>
       </section>
       <section className="blog-placeholder" aria-labelledby="blog-placeholder-title">
         <p className="eyebrow">Blog / Notes</p>

@@ -1,28 +1,31 @@
 :root {
   font-family: 'Segoe UI', Arial, sans-serif;
-  color: #262725;
-  background: #fbfbf9;
+  color: #211f29;
+  background: #faf8f3;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-optical-sizing: auto;
   font-weight: 400;
-  --ink: #262725;
-  --muted: #797b75;
-  --line: #e6e7e2;
-  --paper: #fbfbf9;
-  --accent: #666960;
+  --ink: #211f29;
+  --muted: #5c5961;
+  --accent: #4838a6;
+  --line: #d5d0c9;
+  --paper: #faf8f3;
+  --display: Georgia, 'Times New Roman', serif;
 }
 
 * { box-sizing: border-box; }
-html { min-width: 320px; scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { min-width: 320px; scroll-behavior: smooth; scroll-padding-top: 108px; }
 body { margin: 0; min-width: 320px; }
-body, button, a { font-family: 'Segoe UI', Arial, sans-serif; }
+button, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button { font: inherit; cursor: pointer; }
 a { color: inherit; }
-button, a { -webkit-tap-highlight-color: transparent; }
-::selection { background: #dfe7dc; color: var(--ink); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { background: #dce7d7; color: #233529; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+h1, h2, h3, h4, p { margin-top: 0; }
+svg { flex-shrink: 0; }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }

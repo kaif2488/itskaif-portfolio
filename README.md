@@ -1,16 +1,35 @@
-# React + Vite
+# Kaaf Siddique — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive developer portfolio built with React 19, Vite 8, and plain CSS. Includes selected client and API projects, professional experience, skills, education, contact links, and a downloadable resume.
 
-Currently, two official plugins are available:
+## Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev
+```
 
-## React Compiler
+## Checks and production preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm run lint
+npm run build
+npm run preview
+```
 
-## Expanding the ESLint configuration
+## Updating the portfolio
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/data/portfolio.js`: profile links, projects, experience, skills, and education.
+- `src/App.jsx`: page sections and reusable components. Hero, about, and contact copy live here.
+- `src/App.css`: component layout, mobile navigation, and print styles.
+- `src/index.css`: fonts, theme, and accessibility defaults.
+- `public/Kaaf_Siddique_Resume.pdf`: downloadable resume; replace this file to update it.
+- `index.html`: search and social sharing metadata.
+
+The site uses system fonts. It has no backend, analytics, or contact form. Contact is through email, LinkedIn, and GitHub. Email copying uses the Clipboard API and requires HTTPS or localhost; a visible email link remains available when copying is unavailable.
+
+## Hosting
+
+Deploy the `dist` folder after running `npm run build`. Configure the host to serve `index.html` for application paths such as `/blog`. The blog route is retained for future notes and currently shows an honest empty state; it is linked in the footer rather than the main recruiter navigation. Asset URLs assume the site is hosted at the domain root.
+
+Portfolio content is aligned with the supplied ATS resume. No traffic figures, business results, or other unverified metrics are included.
